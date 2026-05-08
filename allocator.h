@@ -15,4 +15,6 @@ void stub_free(IAllocator *self, void *ptr);
 void *stub_realloc(IAllocator *self, void *ptr, size_t new_size);
 void stub_reset(IAllocator *self);
 
+IAllocator create_sys_alloc(void);
+
 #endif
